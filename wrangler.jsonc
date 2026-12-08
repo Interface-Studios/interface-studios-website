@@ -1,0 +1,9 @@
+{
+  // Cloudflare Workers settings. "name" becomes the first part of your free address.
+  "name": "interface-studios",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",           // only this folder goes online
+    "not_found_handling": "404-page"   // show 404.html for wrong addresses
+  }
+}

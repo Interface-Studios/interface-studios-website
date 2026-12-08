@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://interface-studios.YOUR-SUBDOMAIN.workers.dev/sitemap.xml
