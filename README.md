@@ -48,7 +48,7 @@ This uses **Cloudflare Workers** static files, which Cloudflare recommends over 
 4. Project name `interface-studios`, build command empty, deploy command `npx wrangler deploy`.
 5. Copy your live address, like `https://interface-studios.something.workers.dev`.
 6. **Do not skip:** search across files for
-   `https://interface-studios.YOUR-SUBDOMAIN.workers.dev`
+   `https://interface-studios.interface-studios-za.workers.dev`
    and replace all with your real address (no slash at the end).
 7. `git add .`, `git commit -m "Set live address"`, `git push`.
 

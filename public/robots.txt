@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://interface-studios.YOUR-SUBDOMAIN.workers.dev/sitemap.xml
+Sitemap: https://interface-studios.interface-studios-za.workers.dev/sitemap.xml
